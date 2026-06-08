@@ -1,0 +1,218 @@
+# Question 1: Print and Cat Functions
+Task:
+Write an R program that displays the following using both print() and cat() functions:
+
+Your Name
+Your Age
+Your Favorite Programming Language
+
+
+name <- readline("enter  your name :")
+age<-readline("enter your age:")
+language<-readline("enter your favorite programming language:")
+
+cat("\n  name is", name)
+cat("\n  age is",age)
+cat("\n  favorite progarmming language",language)
+
+Question 2: Variables and Data Types
+Task: Create variables of the following types:
+
+A numeric value A character string A logical value Use class() and typeof() to display the type of each variable
+
+# Numeric value
+num <- 25
+
+# Character string
+name <- "Jyoti"
+
+# Logical value
+result <- TRUE
+
+# Display class
+class(num)
+class(name)
+class(result)
+
+# Display type
+typeof(num)
+typeof(name)
+typeof(result)
+
+Question 3: User Input and Type Conversion
+Task: Take a number as input from the user, and:
+
+Display its type Convert it into a character Show the converted value and new type
+num1 <-as.integer(readline("enter your numbar:"))
+print(num1)
+class(num1)
+typeof(num1)
+
+char_ty<-as.character(num1)
+cat(char_ty)
+class(char_ty)
+typeof(char_ty)
+
+Question 4: Arithmetic Operations
+Task: Declare two variables a = 15, b = 4. Perform and display the result of:
+
+Addition, Subtraction Multiplication, Division Modulus (%%), Exponent (^)
+
+a=as.integer(readline("enter a number 1 "))
+ b=as.integer(readline("enter a number 2"))
+ c = a+b
+ cat("your result is :",c)
+
+a=as.integer(readline("enter a number 1 "))
+ b=as.integer(readline("enter a number 2"))
+ c = a-b
+ cat("your result is :",c)
+
+a=as.integer(readline("enter a number 1 "))
+ b=as.integer(readline("enter a number 2"))
+ c = a*b
+ cat("your result is :",c)
+
+a=as.integer(readline("enter a number 1 "))
+ b=as.integer(readline("enter a number 2"))
+ c = a/b
+ cat("your result is :",c)
+
+a=as.integer(readline("enter a number 1 "))
+ b=as.integer(readline("enter a number 2"))
+ c = a%%b
+ cat("your result is :",c)
+
+a=as.integer(readline("enter a number 1 "))
+ b=as.integer(readline("enter a number 2"))
+ c = a^b
+ cat("your result is:",c)
+
+
+Question 5: Relational and Logical Operators
+Task:
+Take two numbers from the user.
+
+Compare them using relational operators (>, <, ==, !=)
+
+Apply logical operators to check:
+
+Whether both are greater than 10
+Whether at least one is less than 5
+
+num1 <- as.integer(readline("enter a number 1 "))
+num2 <- as.integer(readline("enter a number 2 "))
+# realtional operators
+cat("num1 > num2 :", num1 > num2, "\n")
+cat("num1 < num2 :", num1 < num2, "\n")
+cat("num1 == num2 :", num1 == num2, "\n")
+cat("num1 != num2 :", num1 != num2, "\n")
+
+# Logical operators
+cat("Both numbers greater than 10 :",
+    (num1 > 10) & (num2 > 10), "\n")
+
+cat("At least one number less than 5 :",
+    (num1 < 5) | (num2 < 5), "\n"
+
+Question 6: Membership Operator
+Task:
+Create a vector x <- c(10, 20, 30, 40, 50)
+Check if c(20, 35, 50) are members of x using %in
+
+x<-c(10,20,30,40,50)
+c(20, 35, 50) %in% x
+
+Question 7: Sequence Operator and Filtering
+Task:
+Use : operator to generate a sequence from 1 to 30
+
+Print all values divisible by 3
+Print their count
+
+# Generate sequence
+x <- 1:30
+div_by_3 <- x[x %% 3 == 0]
+print(div_by_3)
+print(length(div_by_3))
+
+Question 8: Matrix Multiplication
+Task:
+Create two 2x2 matrices
+
+# First matrix
+A <- matrix(c(1, 2, 3, 4), nrow = 2, ncol = 2)
+
+# Second matrix
+B <- matrix(c(5, 6, 7, 8), nrow = 2, ncol = 2)
+
+# Display matrices
+print(A)
+print(B)
+
+# Matrix multiplication
+result <- A %*% B
+
+# Display result
+print(result)
+
+Question 9: Assignment and Special Operators
+Task:
+Assign the value 100 to variable x using <-, =, and ->.
+Use print() to show all values and confirm they hold the same result
+
+x1 <- 100
+x2 = 100
+100 -> x3
+print(x1)
+print(x2)
+print(x3)
+
+Question 10: Conditional Statements (if, if else, nested if else)
+Task:
+Take an integer as input and:
+
+Use if to check if it's a positive number
+
+Use if...else to check if it's even or odd
+
+Use nested if...else to check:
+
+If divisible by 2 and 5, print "Divisible by 2 and 5"
+If only divisible by 2, print "Divisible by 2"
+If only divisible by 5, print "Divisible by 5"
+Else, print "Not divisible by 2 or 5"
+
+  x <- as.integer(readline("enter a number"))
+  if (x > 0)
+    print("positive  number ")
+
+if (x %% 2 == 0){
+  print("number is even")
+}else{
+  print("negative number")
+}
+
+# 3. Nested if...else
+if (num %% 2 == 0) {
+  
+  if (num %% 5 == 0) {
+    print("Divisible by 2 and 5")
+  } else {
+    print("Divisible by 2")
+  }
+  
+} else {
+  
+  if (num %% 5 == 0) {
+    print("Divisible by 5")
+  } else {
+    print("Not divisible by 2 or 5")
+  }
+  
+}
+
+
+
+
+
